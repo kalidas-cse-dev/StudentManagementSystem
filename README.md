@@ -37,5 +37,5 @@ A simple ASP.NET MVC web application to manage student records, demonstrating th
 
 ## ✍️ Author
 
-Created by A S Srividhya — aspiring ASP.NET MVC developer.
+Created by Kalidas B —  ASP.NET MVC developer.
 
