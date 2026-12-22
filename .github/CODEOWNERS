@@ -1,0 +1,5 @@
+# Automatically request repository owner review for all files
+* @kalidas-cse-dev
+
+# Protect the CODEOWNERS file
+/.github/CODEOWNERS @kalidas-cse-dev
